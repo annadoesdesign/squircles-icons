@@ -13,6 +13,9 @@
   },
   "author": "Anna Everhart <anna@annadoesdesign.com> (https://annadoesdesign.com)",
   "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
   "type": "module",
   "sideEffects": false,
   "main": "dist/index.cjs",
